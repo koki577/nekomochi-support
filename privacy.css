@@ -1,0 +1,48 @@
+/* Shared links on the help pages */
+#faq .policy-link,footer .policy-link,.policy-body a {
+    color:var(--red);font-weight:650;text-decoration:underline;
+    text-decoration-thickness:1px;text-underline-offset:.23em;
+    overflow-wrap:anywhere
+}
+footer .wrap{flex-wrap:wrap;gap:8px}
+footer a{padding-block:9px}
+@media(max-width:630px){
+    footer .policy-link{order:-1;flex-basis:100%}
+    footer .wrap{padding:18px 0 24px}
+}
+/* Policy */
+.policy-heading,.policy-body,.policy footer .wrap{max-width:780px}
+.policy-heading{padding:42px 0;position:relative}
+.policy h1{font-size:clamp(25px,6.8vw,48px);margin:8px 0 12px;text-wrap:balance}
+.policy time{font-size:14px;color:var(--light)}
+.policy-body{padding:34px 0 0;line-height:1.95}
+.policy-body .summary{font-weight:550;color:var(--ink);font-size:1.06em}
+.jump-list{list-style:none;margin:24px 0 6px;padding:17px 24px;border:1px solid var(--rule);
+    background:#fff0d8;border-radius:14px;display:grid;grid-template-columns:1fr 1fr;
+    column-gap:18px;font-size:15px;line-height:1.55;counter-reset:number}
+.jump-list li{counter-increment:number}
+.jump-list a{display:flex;align-items:baseline;gap:12px;padding:9px 0;text-decoration:none}
+.jump-list a:before{content:counter(number,decimal-leading-zero);color:#96521b;font:600 15px Georgia,serif}
+.jump-list a:hover{text-decoration:underline}
+.policy-body section{padding:32px 0;border-bottom:1px solid var(--rule);scroll-margin-top:4px}
+.policy h2{display:flex;align-items:baseline;font-size:clamp(21px,3vw,28px);margin-bottom:16px;gap:13px;text-wrap:pretty}
+.policy h2 span{display:inline-grid;place-items:center;border-radius:10px;background:var(--red);
+    color:var(--light);font:600 17px Georgia,serif;min-width:36px;height:36px;align-self:flex-start}
+.policy p+p,.policy ul{margin:14px 0 0}
+.policy ul{color:#664530;padding:0 0 0 1.45em;margin-bottom:14px}
+.policy ul li{margin:6px 0;padding-left:.3em}
+.policy li::marker{color:var(--red)}
+.policy-body a:hover{text-decoration-thickness:2px}
+.policy .back{display:inline-block;margin-top:20px;padding:10px 0}
+.policy footer .wrap{padding-top:12px}
+@media(max-width:740px){
+    .policy-heading{padding:29px 0}
+    .policy-body{padding-top:24px}
+    .policy-body section{padding:25px 0}
+    .policy h2{gap:10px;line-height:1.48}
+    .policy h2 span{font-size:15px;min-width:32px;height:32px}
+    .jump-list{grid-template-columns:1fr;padding:10px 17px;margin-top:19px}
+    .jump-list li+li{border-top:1px solid #e9cdab}
+    .jump-list a{padding:11px 0}
+}
+@media(max-width:360px){.brand{font-size:17px}.lang{gap:5px;padding:5px 9px}}
